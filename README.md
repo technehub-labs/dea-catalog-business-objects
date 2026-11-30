@@ -1,4 +1,5 @@
-# OpenDEA Business Objects (dea-catalog-business-objects)
+# Enterprise Business Objects 
+*(OpenDEA - dea-catalog-business-objects)*
 
 ## Business Objects (BO)
 
