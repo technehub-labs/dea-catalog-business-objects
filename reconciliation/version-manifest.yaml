@@ -258,9 +258,9 @@ records:
     file: entities/v1-alpha/stock-keeping-unit-x6rq8r/objects-object-stock-keeping-unit-x6rq8r.yaml
     version: 1.0.0
   objects:object-subscriber-muj94k:
-    content_hash: b13fdac0fdbca195
+    content_hash: ae93d0634e89f1a6
     file: entities/v1-alpha/subscriber-muj94k/objects-object-subscriber-muj94k.yaml
-    version: 1.0.0
+    version: 1.0.1
   objects:object-subscription-3v98yb:
     content_hash: 5f71738d6a79a94f
     file: entities/v1-alpha/subscription-3v98yb/objects-object-subscription-3v98yb.yaml
