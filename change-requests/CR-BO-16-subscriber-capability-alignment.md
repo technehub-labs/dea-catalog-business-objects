@@ -77,9 +77,9 @@ Per [Versioning Policy](../docs/versioning.md), the capability-reference change 
 - [x] AC-03 Subscriber record version incremented to 1.0.1.
 - [x] AC-04 Subscriber README documents both capability relationships.
 - [x] AC-05 Documentation does not assign Subscriber party-identity ownership to Subscription and Service Management.
-- [ ] AC-06 Version manifest regenerated and VER-001..003 checked.
-- [ ] AC-07 Both capability references resolve at sibling catalog HEAD (XREF-001..002).
-- [ ] AC-08 Repository validation and conformance gates checked.
+- [x] AC-06 Version manifest regenerated and VER-001..003 pass.
+- [x] AC-07 Both capability references resolve at sibling catalog HEAD (XREF-001..002).
+- [x] AC-08 Repository validation and conformance gates pass.
 - [x] AC-09 No process references, Information Model attributes, Business Object relationships or capability definitions changed.
 
 ## 6. Out of scope and preserved boundaries
