@@ -1,7 +1,7 @@
 id: objects:object-subscriber-muj94k
 name: Subscriber
 type: BusinessObject
-version: 1.0.0
+version: 1.0.1
 object_class: party
 object_subclass: subscriber
 ecf_domain: party-relationship
@@ -12,6 +12,7 @@ description: >
 lifecycle_status: active
 capabilities_consumed:
   - capabilities:capability-customer-management-f3n8wb
+  - capabilities:capability-subscription-and-service-management-p3n8rt
 processes_involved:
   - processes:process-pr-operate-bbe384
   - processes:process-pr-activate-6qzuve
@@ -25,5 +26,8 @@ provenance:
     - cr: CR-BO-15
       date: 2026-10-30
       change: Telecom operator / digital service provider enrichment (CR-BO-06 scope continuation).
+    - cr: CR-BO-16
+      date: 2026-12-21
+      change: Added the canonical Subscription and Service Management capability binding alongside Customer Management.
 metadata:
   seed_record: "false"
