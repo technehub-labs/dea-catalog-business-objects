@@ -10,7 +10,7 @@ Documentation for Business Object record [`objects:object-subscriber-muj94k`](ob
 |---|---|
 | id | `objects:object-subscriber-muj94k` |
 | Type | `BusinessObject` |
-| Version | 1.0.0 |
+| Version | 1.0.1 |
 | Lifecycle status | `active` |
 | ECF cell | party-relationship · operate |
 | Admitted by | [CR-BO-15](../../../change-requests/CR-BO-15-eighth-admission-telecom-dsp.md) (2026-10-30) |
@@ -33,17 +33,22 @@ A party holding an active service subscription with the operator: the contract-b
 
 ### Capabilities acting on this object
 
-- `capabilities:capability-customer-management-f3n8wb`
+- `capabilities:capability-customer-management-f3n8wb` — establishes, develops and ends the enterprise's relationship with the party it serves.
+- `capabilities:capability-subscription-and-service-management-p3n8rt` — manages the Subscriber and associated Service Instance lifecycle, including activation, change, suspension and retirement.
+
+These capabilities are complementary. Customer Management addresses the customer relationship; Subscription and Service Management addresses the operational subscription and service lifecycle. The latter does not establish ownership of Subscriber party identity.
 
 ### Processes involved
 
 - `processes:process-pr-operate-bbe384`
 - `processes:process-pr-activate-6qzuve`
 
+No process bindings were added by CR-BO-16.
+
 ## Lifecycle
 
-Anchored at activation on 2026-10-30 (CR-BO-15); `current_state` is a domain business label distinct from the universal `ecf_stage` coordinate.
+Anchored at activation on 2026-10-30 (CR-BO-15); `current_state` is a domain business label distinct from the universal `ecf_stage` coordinate. CR-BO-16 does not change the Subscriber's state model, lifecycle semantics or ECF placement.
 
 ## Governance
 
-Admitted under CR-BO-15; every cross-catalog reference resolves against the sibling catalog HEADs (IDM-003; enforced by the XREF gate). Version integrity enforced by the VER gates (CR-BO-13).
+Admitted under CR-BO-15. CR-BO-16 adds the canonical Subscription and Service Management capability binding while retaining Customer Management. Every cross-catalog reference resolves against the sibling catalog HEADs (IDM-003; enforced by the XREF gate). Version integrity is enforced by the VER gates (CR-BO-13).
