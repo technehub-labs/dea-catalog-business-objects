@@ -724,14 +724,14 @@ catalog:
   - candidate_count: 0
     canonical_count: 1
     id: objects:object-subscriber-muj94k
-    last_modified: '2026-10-29'
+    last_modified: '2026-12-21'
     lifecycle_status: active
     path: entities/v1-alpha/subscriber-muj94k/objects-object-subscriber-muj94k.yaml
     research_count: 0
     retired_count: 0
     state: canonical
     type: BusinessObject
-    version: 1.0.0
+    version: 1.0.1
   - candidate_count: 0
     canonical_count: 1
     id: objects:object-subscription-3v98yb
